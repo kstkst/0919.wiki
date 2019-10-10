@@ -1,8 +1,24 @@
+# 개발환경 구성
+
+***
+
+### 서버 : tomcat > https://tomcat.apache.org/download-80.cgi
+### 프로그램 언어 : java,jsp > https://www.oracle.com/technetwork/java/javase/downloads/index.html
+### 데이터베이스 : mysql > https://www.mysql.com/downloads/
+
+
+***
+
+
+
+
 ## 목차
 1. 메인화면 벤치마킹
 2. 게시판리스트
 3. 기능개발 
 
+
+***
 
 # 벤치마킹개요
 
